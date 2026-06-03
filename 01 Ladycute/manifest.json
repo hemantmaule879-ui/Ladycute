@@ -1,0 +1,18 @@
+{
+  "name": "Ladycute Fashion Boutique",
+  "short_name": "Ladycute",
+  "description": "Premium Women's Kurtis, Ethnic Wear & Imitation Jewellery Store",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FAFAFA",
+  "theme_color": "#B76E79",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "hero_banner.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

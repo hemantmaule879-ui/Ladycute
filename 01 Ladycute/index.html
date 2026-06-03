@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ladycute | Premium Women's Kurtis & Ethnic Jewellery</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Explore Ladycute's premium collection of designer women's Kurtis, Ethnic wear, Kundan jewellery sets, earrings, and fashion accessories. Elevate your traditional style.">
+  <meta name="keywords" content="women kurtis, ethnic wear, imitation jewellery, kundan set, fashion accessories, indian fashion, designer kurtis, online boutique">
+  <meta name="author" content="Ladycute">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ladycute | Premium Women's Kurtis & Ethnic Jewellery">
+  <meta property="og:description" content="Explore Ladycute's premium collection of designer women's Kurtis, Ethnic wear, Kundan jewellery sets, and fashion accessories. Elevate your style.">
+  <meta property="og:image" content="hero_banner.png">
+  
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Ladycute | Premium Women's Kurtis & Ethnic Jewellery">
+  <meta property="twitter:description" content="Explore Ladycute's premium collection of designer women's Kurtis, Ethnic wear, Kundan jewellery sets, and fashion accessories. Elevate your style.">
+  <meta property="twitter:image" content="hero_banner.png">
+
+  <!-- Mobile App PWA Meta -->
+  <meta name="theme-color" content="#B76E79">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="hero_banner.png">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="index.css">
+  
+  <!-- FontAwesome Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+  <!-- Sticky Header Shell -->
+  <header id="app-header"></header>
+
+  <!-- Slide-down Search Bar Overlay -->
+  <div class="search-overlay" id="search-overlay">
+    <form class="search-container" id="search-bar-form">
+      <i class="fas fa-search" style="color: var(--primary-rose-gold);"></i>
+      <input type="text" placeholder="Search for Cotton Kurtis, Kundan Earrings, Necklaces..." class="search-input" id="search-bar-input">
+      <button type="button" class="search-close-btn" id="search-close" aria-label="Close Search">
+        <i class="fas fa-times"></i>
+      </button>
+    </form>
+  </div>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="drawer-overlay" id="drawer-overlay"></div>
+  <aside class="mobile-drawer" id="mobile-drawer">
+    <div class="drawer-header">
+      <a href="#home" class="nav-logo" style="font-size: 1.4rem;">
+        <i class="fas fa-gem" style="font-size: 1.1rem;"></i> LADYCUTE
+      </a>
+      <button class="drawer-close" id="mobile-menu-close" aria-label="Close Menu">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+    <nav class="drawer-links">
+      <a href="#home" class="active">Home</a>
+      <a href="#shop">Shop Collections</a>
+      <a href="#shop?category=kurtis">Women's Kurtis</a>
+      <a href="#shop?category=jewellery">Ethnic Jewellery</a>
+      <a href="#account">My Account</a>
+    </nav>
+    <div style="margin-top: auto; border-top: 1px solid var(--border-color); padding-top: 20px;">
+      <p style="font-size: 0.8rem; color: var(--text-gray); text-align: center;">🛍️ Fast Shipping across India</p>
+    </div>
+  </aside>
+
+  <!-- Dynamic Content Mounted Here -->
+  <main id="app-view"></main>
+
+  <!-- Footer Shell -->
+  <footer id="app-footer"></footer>
+
+  <!-- Floating WhatsApp Widget -->
+  <div class="whatsapp-widget" id="whatsapp-widget" title="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </div>
+
+  <!-- General Purpose Modal (Quick View, Size Guides) -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal-content-box">
+      <button class="modal-close-btn" id="modal-close" aria-label="Close Modal"><i class="fas fa-times"></i></button>
+      <div id="modal-content-area">
+        <!-- Content injected dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- App Controller Module Entry Point -->
+  <script type="module" src="app.js"></script>
+
+</body>
+</html>
